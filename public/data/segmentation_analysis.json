@@ -1,62 +1,89 @@
 {
   "Global": {
-    "By Type": {
-      "Sub-Normothermic Perfusion (20–34°C)": {},
-      "Warm or Normothermic Perfusion (35–37°C)": {}
+    "By Services Offered": {
+      "Program Setup & Regulatory Enablement": {
+        "Country regulatory pathway assessment": {},
+        "Named patient approval filings": {},
+        "Import permits & customs documentation": {},
+        "Others (Program Setup & Regulatory Enablement)": {}
+      },
+      "Drug Access & Supply Management": {
+        "Global drug sourcing": {},
+        "Supplier qualification & audit": {}
+      },
+      "Logistics & Distribution": {
+        "International shipping coordination": {},
+        "Customs clearance & last-mile delivery": {},
+        "Risk mitigation": {}
+      },
+      "Clinical & Medical Oversight": {
+        "Physician engagement & onboarding": {},
+        "Medical information services": {},
+        "Treatment protocol guidance": {}
+      },
+      "Patient Access & Case Management": {},
+      "Pharmacovigilance & Compliance Monitoring": {
+        "Safety data collection": {},
+        "Adverse event reporting (local/global)": {},
+        "Periodic safety reporting": {},
+        "Risk management plan execution": {}
+      },
+      "Commercial & Data Services": {}
     },
-    "By Organ Type": {
-      "Liver": {},
-      "Heart": {},
-      "Lung": {},
-      "Kidney": {},
-      "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": {}
+    "By Therapy Area": {
+      "Oncology": {
+        "Lung Cancer": {},
+        "Breast Cancer": {},
+        "Colorectal Cancer": {},
+        "Prostate Cancer": {},
+        "Gastric Cancer": {},
+        "Others (Oncology)": {}
+      },
+      "Rare Diseases (Genetic / Orphan conditions)": {
+        "Genetic Disorders": {},
+        "Rare Metabolic Disorders": {},
+        "Rare Neurological Disorders": {},
+        "Rare Autoimmune & Inflammatory Disorders": {},
+        "Others (Rare Diseases)": {}
+      },
+      "Neurology": {},
+      "Autoimmune & Inflammatory Diseases": {},
+      "Infectious Diseases": {},
+      "Others (Hematology, Metabolic & Endocrine Disorders, Cardiovascular Diseases, Respiratory Diseases)": {}
     },
-    "Application / Use Case": {
-      "Organ Preservation": {},
-      "Viability Assessment": {},
-      "Physiologic Transport": {},
-      "Reconditioning Marginal Organs": {},
-      "Others (Research Use / Protocol development)": {}
+    "By Delivery Mode": {
+      "Direct-to-Hospital Delivery": {},
+      "Specialty Pharmacy Distribution": {},
+      "Home Delivery (Direct-to-Patient)": {},
+      "Physician Office / Clinic Administration": {}
+    },
+    "By Program Type": {
+      "Pre-Approval (Compassionate Use Programs)": {},
+      "Early Access Programs (EAPs)": {},
+      "Post-Approval / Pre-Launch Access Programs": {},
+      "Commercial Supply Gap Programs": {}
+    },
+    "By Drug Type": {
+      "Small Molecules": {},
+      "Biologics": {},
+      "Advanced Therapies": {},
+      "Radiopharmaceuticals (Nuclear Medicine)": {}
     },
     "By End User": {
-      "Hospitals & Clinics": {},
-      "Specialty Clinic/Centers": {},
-      "Transplant Centers": {},
-      "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": {}
+      "Hospitals": {},
+      "Specialty Clinics": {},
+      "Physicians": {},
+      "Patients (Direct Access Cases)": {}
     },
     "By Region": {
-      "North America": {
-        "U.S.": {},
-        "Canada": {}
-      },
-      "Europe": {
-        "U.K.": {},
-        "Germany": {},
-        "Italy": {},
-        "France": {},
-        "Spain": {},
-        "Russia": {},
-        "Rest of Europe": {}
-      },
       "Asia Pacific": {
         "China": {},
         "India": {},
-        "Japan": {},
-        "South Korea": {},
-        "ASEAN": {},
+        "Singapore": {},
+        "New Zealand": {},
+        "Hong Kong": {},
         "Australia": {},
         "Rest of Asia Pacific": {}
-      },
-      "Latin America": {
-        "Brazil": {},
-        "Argentina": {},
-        "Mexico": {},
-        "Rest of Latin America": {}
-      },
-      "Middle East & Africa": {
-        "GCC": {},
-        "South Africa": {},
-        "Rest of Middle East & Africa": {}
       }
     }
   }
